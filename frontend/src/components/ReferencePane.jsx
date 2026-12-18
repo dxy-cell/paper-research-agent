@@ -60,7 +60,7 @@ export default function ReferencePane({
             image={Empty.PRESENTED_IMAGE_SIMPLE}
             description={
               <span style={{ color: "#64748b", fontSize: 13, lineHeight: 1.7 }}>
-                点击报告或问答中的 <Tag color="blue">[Ref-N]</Tag> 引用标签，
+                点击报告或问答中的 <Tag color="blue">P2</Tag> 页码上标，
                 <br />
                 或点击左侧论文标题，即可在此对照查看原段落、实验表格与 PDF 原页
               </span>
@@ -98,9 +98,6 @@ export default function ReferencePane({
         <Space size={6} wrap>
           {isCitationMode ? (
             <>
-              <Tag color="blue" style={{ margin: 0, fontWeight: 600 }}>
-                [{citation.ref_id}]
-              </Tag>
               <Tag
                 color={isTable ? "gold" : "default"}
                 icon={isTable ? <TableOutlined /> : <FileTextOutlined />}
