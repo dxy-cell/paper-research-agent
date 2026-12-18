@@ -1,4 +1,10 @@
 # 科研文献智能检索与分析平台
+![LLM](https://img.shields.io/badge/LLM-Qwen3.8--Flash%20%7C%20Qwen3--VL-blue)
+![Agent](https://img.shields.io/badge/Agent-LangGraph%20%7C%20FastAPI-orange)
+![Frontend](https://img.shields.io/badge/Frontend-React%2019%20%7C%20Ant%20Design-brightgreen)
+![VectorDB](https://img.shields.io/badge/Vector%20DB-ChromaDB-purple)
+![Deploy](https://img.shields.io/badge/Deploy-Docker-2496ED)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
 面向个人科研、文献综述与实验对比的本地 AI 文献工作台（参考 PaperQA2 架构设计），覆盖 **中英文学术检索 → 多模态识表解析 → 本地向量知识库 → Agent 反思迭代综述 → 精读溯源问答 → Zotero 一键归档** 全流程。
 
