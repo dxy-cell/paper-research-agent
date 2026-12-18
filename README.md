@@ -8,11 +8,11 @@
 
 **1. 智能科研调研全流程（多方向分类 + 中英术语扩展 + 论文筛选 + Zotero 联动）**
 
-![智能科研调研全流程](docs/images/demo_research_workflow.jpg)
+![智能科研调研全流程](docs/images/demo_research_workflow.png)
 
 **2. 带页码溯源的科研调研报告与右侧 PDF 原页并排对照**
 
-![带页码溯源的科研调研报告与右侧 PDF 原页对照](docs/images/demo_report_traceability.jpg)
+![带页码溯源的科研调研报告与右侧 PDF 原页对照](docs/images/demo_report_traceability.png)
 
 ---
 
