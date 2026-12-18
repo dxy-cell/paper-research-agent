@@ -1,0 +1,15 @@
+services:
+  paper-agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: paper-research-agent
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./backend/.env
+    volumes:
+      - ./backend/data:/app/backend/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

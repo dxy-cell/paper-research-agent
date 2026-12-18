@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Secrets
+.env
+
+# Local PDFs, Vector DB data, and generated reports (keep folder structure only)
+backend/data/pdfs/*.pdf
+backend/data/pdfs/*.part
+backend/data/chroma_db/*
+backend/data/latest_report.md
+backend/data/metadata_cache.json
+backend/data/paper_categories.json
+backend/data/research_history.json
+backend/data/chat_history.json
+!backend/data/pdfs/.gitkeep
+!backend/data/chroma_db/.gitkeep
+
+# Frontend
+node_modules/
+frontend/dist/
+.DS_Store
